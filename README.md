@@ -1,7 +1,54 @@
-# Trenfopeus
+# Trenfopeus (ENG)
 **English** | [Русский](#trenfopeus-ru)
 
-(Весь текст и скриншоты на английском...)
+## About the Project
+I got tired of online services that either lack the tracks I want or remove my favorites. The solution is to use a local player where no one can take away your favorite music.
+
+<br>
+
+## Features of the Trenfopeus Local Player
+
+1. **Portability**: No installation required; it runs even at work without administrator rights. You can carry the player with its library on a USB flash drive without copying it to every computer, as it runs directly from the drive. Each copy of the program folder acts as a separate library, if you need it.
+2. **Strict Sorting and Track Safety**: Thanks to a three-layer architecture, the manual order of tracks is preserved even when shuffling a playlist. Furthermore, the player will never delete, move, or modify your tracks—any such interaction happens exclusively inside the player itself.
+3. **Tags**: A solid list of tracks can be visually diversified and split into separate playlists using tags. Tags are displayed on the tracks in the list, and you can assign color styles to the tags themselves. Each tag is its own mini-section with its own sorting that filters the general track list without breaking it. There is also a dedicated section for untagged tracks.
+
+<br>
+
+## How to Use
+
+### Getting Started
+1. Open the latest version in the Releases section.
+2. Download the `Trenfopeus_update.zip` archive in the Assets section.
+3. Extract the files to a folder convenient for you.
+4. Run `Trenfopeus.exe` — done.
+
+### Overview
+* **Adding media:** You can load tracks and videos from anywhere on your computer by simply dragging and dropping them into the track list window.
+* `Tracks/` — if you store files in this folder, the player can be carried on a USB flash drive along with the entire library without losing file paths.
+* `Themes/` — custom color palettes for the player are exported to and loaded from here.
+* `Orders/` — saved sorting orders are exported here.
+* `Icons/` — icons for all interface buttons are automatically loaded from here.
+* `Covers/` — thumbnails of media files that do not have embedded covers are automatically saved here.
+
+### Tip on How to Update Your Music and Video Library
+The most complex scenario is when you have identical libraries on your computer and a USB flash drive:
+1. Drag and drop the tracks into the player's list both on your computer and on the connected flash drive. Now the new tracks won't get lost among the old ones.
+2. Drag and drop the tracks into the `Tracks/` folder on the flash drive. When moving files to another drive, they are copied, which means they will remain available for the next step.
+3. Drag and drop the tracks into the `Tracks/` folder on your computer and restart the player. The paths will update to the new ones.
+4. After manual sorting, copy the `library.json` and `tags.json` files from your computer to the flash drive, replacing the existing ones. Both the new paths and your sorting will be synchronized.
+
+<br>
+
+## Development Stage
+
+### Current
+* **Stage 3**: Improving the player. Practical daily use, identifying issues and new ideas, and making changes that were not previously planned.
+### Past
+* **Stage 1**: Skeleton. The most essential features without which the core of the player cannot function.
+* **Stage 2**: Meat. Additional features that were originally planned.
+### Future
+* **Stage 4**: Design. Replacing square buttons with icons, creating a player logo, improving the shape and styles of UI objects, interaction responsiveness, and sound effects.
+
 
 ---
 
