@@ -42,13 +42,13 @@ The most complex scenario is when you have identical libraries on your computer 
 ## Development Stage
 
 ### Current
-* **Stage 3**: Improving the player. Practical daily use, identifying issues and new ideas, and making changes that were not previously planned
+* **Stage 3: Improving the player**. Practical daily use, identifying issues and new ideas, and making changes that were not previously planned
 ### Past
-* **Stage 1**: Skeleton. The most essential features without which the core of the player cannot function
-* **Stage 2**: Meat. Additional features that were originally planned
+* **Stage 1: Skeleton**. The most essential features without which the core of the player cannot function
+* **Stage 2: Meat**. Additional features that were originally planned
 ### Future
-* **Stage 4**: Design. Replacing square buttons with icons, creating a player logo, improving the shape and styles of UI objects, interaction responsiveness, and sound effects
-* **Stage 5**: Support. Very rare changes to the player, as even with a seemingly completed project, new ideas may still occasionally emerge or bugs may be found
+* **Stage 4: Design**. Replacing square buttons with icons, creating a player logo, improving the shape and styles of UI objects, interaction responsiveness, and sound effects
+* **Stage 5: Support**. Very rare changes to the player, as even with a seemingly completed project, new ideas may still occasionally emerge or bugs may be found
 
 
 ---
@@ -95,10 +95,10 @@ The most complex scenario is when you have identical libraries on your computer 
 ## Стадия разработки
 
 ### Сейчас
-* **3 стадия**: Улучшение плеера. Практическое его использование, выявление проблем, новых идей и внесение изменений, которые ранее не были запланированы
+* **3 стадия: Улучшение плеера**. Практическое его использование, выявление проблем, новых идей и внесение изменений, которые ранее не были запланированы
 ### Было
-* **1 стадия**: Скелет. Самые важные функции без которых не работает основа плеера
-* **2 стадия**: Мясо. Дополнительные функции, которые были изначально запланированы
+* **1 стадия: Скелет**. Самые важные функции без которых не работает основа плеера
+* **2 стадия: Мясо**. Дополнительные функции, которые были изначально запланированы
 ### Будет
-* **4 стадия**: Дизайн. Замена квадратных кнопок на иконки, логотип плеера, улучшение формы и стилей объектов, отзывчивость от взаимодействия, звуковые эффекты
-* **5 стадия**: Поддержка. Очень редкие изменения в плеере, ведь даже при, казалось бы, завершённом проекте, всё ещё могут редко появляться новые идеи или находиться баги 
+* **4 стадия: Дизайн**. Замена квадратных кнопок на иконки, логотип плеера, улучшение формы и стилей объектов, отзывчивость от взаимодействия, звуковые эффекты
+* **5 стадия: Поддержка**. Очень редкие изменения в плеере, ведь даже при, казалось бы, завершённом проекте, всё ещё могут редко появляться новые идеи или находиться баги 
