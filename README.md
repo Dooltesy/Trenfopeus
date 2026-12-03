@@ -30,7 +30,7 @@ I got tired of online services that either lack the tracks I want or remove my f
 * `Icons/` - icons for all interface buttons are automatically loaded from here
 * `Covers/` - thumbnails of media files that do not have embedded covers are automatically saved here
 
-### Tip on How to Update Your Music and Video Library
+### Tip on How to Update Your Music and Video Library and Synchronize it
 The most complex scenario is when you have identical libraries on your computer and a USB flash drive:
 1. Drag and drop the tracks into the player's list both on your computer and on the connected flash drive. Now the new tracks won't get lost among the old ones
 2. Drag and drop the tracks into the `Tracks/` folder on the flash drive. When moving files to another drive, they are copied, which means they will remain available for the next step
@@ -83,7 +83,7 @@ The most complex scenario is when you have identical libraries on your computer 
 * `Icons/` — отсюда автоматически подгружаются иконки для всех кнопок интерфейса
 * `Covers/` — сюда автоматически сохраняются превью медиафайлов, у которых нет встроенных обложек
 
-### Совет как обновлять библиотеку музыки и видеоклипов
+### Совет как обновлять библиотеку музыки и видеоклипов и синхронизировать её
 Самый сложный сценарий - у вас идентичные библиотеки на компьютере и флешке:
 1. Перетащить треки в список в плеере на компьютере и на подключенной флешке. Теперь новые треки не потеряются среди старых
 2. Перетащить треки в папку `Tracks/` на флешке. При перемещении файлов на другой диск - они копируются, а значит останутся для следующего шага
