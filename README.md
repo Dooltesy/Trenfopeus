@@ -31,13 +31,13 @@ I got tired of online services that either lack the tracks I want or remove my f
 * `Covers/` - thumbnails of media files that do not have embedded covers are automatically saved here
 
 ### Tip on How to Update Your Music and Video Library and Synchronize it
-The most challenging scenario is when you have identical libraries on your computer and on the USB drive:
+The most complex scenario is when you have identical libraries on your computer and on the USB drive:
 * **Loading:**
-1. Drag the tracks into the list in the player on the computer and close it. Now the new tracks won’t get lost among the old ones.
-2. Drag the tracks into the `Tracks/` folder on the computer. After launching the program, the paths will be updated to the new ones.
+1. Drag the tracks into the list in the player on the computer and close it. Now the new tracks won’t get lost among the old ones
+2. Drag the tracks into the `Tracks/` folder on the computer. After launching the program, the paths will be updated to the new ones
 * **Synchronization:**
-3. After manual sorting, upload the sorting file.
-4. Copy the `Tracks/` and `Orders/` folders to the player’s folder on the USB flash drive, merging them and skipping any duplicate files, and then upload the sorting file. Both the tracks and your sorting will be synchronized.
+3. After manual sorting, export the sorting file
+4. Copy the `Tracks/` and `Orders/` folders to the player folder on the USB flash drive, merging and skipping duplicate files, and then import the sorting file. Both the tracks and your sorting will be synchronized
 
 <br>
 
@@ -91,8 +91,8 @@ The most challenging scenario is when you have identical libraries on your compu
 1. Перетащить треки в список в плеере на компьютере и закрыть его. Теперь новые треки не потеряются среди старых
 2. Перетащить треки в папку `Tracks/` на компьютере. После запуска программы пути обновятся на новые
 * **Синхронизация:**
-3. После ручной сортировки, выгрузить файл сортировки
-4. Копировать в папку плеера на флешке папки `Tracks/` и `Orders/` со слиянием и пропуском повторяющихся файлов, а затем загрузить файл сортировки. И треки, и ваша сортировка синхронизируются 
+3. После ручной сортировки, экспортируйте файл сортировки
+4. Копировать в папку плеера на флешке папки `Tracks/` и `Orders/` со слиянием и пропуском повторяющихся файлов, а затем импортируйте файл сортировки. И треки, и ваша сортировка синхронизируются 
 
 <br>
 
