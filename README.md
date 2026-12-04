@@ -1,5 +1,5 @@
 # Trenfopeus (ENG)
-**English** | [Русский](#trenfopeus-ru)
+**English** | [Русский](#trenfopeus-ru) | [Screenshots (Work in Progress) | Скриншоты (Ещё в Разработке)](#screenshots)
 
 ## About the Project
 I got tired of online services that either lack the tracks I want or remove my favorites. The solution is to use a local player where no one can take away your favorite music
@@ -51,7 +51,6 @@ The most complex scenario is when you have identical libraries on your computer 
 ### Future
 * **Stage 4: Design**. Replacing square buttons with icons, creating a player logo, improving the shape and styles of UI objects, interaction responsiveness, and sound effects
 * **Stage 5: Support**. Very rare changes to the player, as even with a seemingly completed project, new ideas may still occasionally emerge or bugs may be found
-
 
 ---
 
@@ -105,4 +104,8 @@ The most complex scenario is when you have identical libraries on your computer 
 * **2 стадия: Мясо**. Дополнительные функции, которые были изначально запланированы
 ### Будет
 * **4 стадия: Дизайн**. Замена квадратных кнопок на иконки, логотип плеера, улучшение формы и стилей объектов, отзывчивость от взаимодействия, звуковые эффекты
-* **5 стадия: Поддержка**. Очень редкие изменения в плеере, ведь даже при, казалось бы, завершённом проекте, всё ещё могут редко появляться новые идеи или находиться баги 
+* **5 стадия: Поддержка**. Очень редкие изменения в плеере, ведь даже при, казалось бы, завершённом проекте, всё ещё могут редко появляться новые идеи или находиться баги
+
+---
+
+# Screenshots (Will be available after 4th stage) | Скриншоты (Будут после 4ой стадии) a name="screenshots"></a>
