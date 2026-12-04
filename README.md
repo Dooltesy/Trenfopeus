@@ -6,19 +6,19 @@ I got tired of online services that either lack the tracks I want or remove my f
 
 <br>
 
-## Features of the Trenfopeus Local Player
-
-1. **Portability**: No installation required; it runs even at work without administrator rights. You can carry the player with its library on a USB flash drive without copying it to every computer, as it runs directly from the drive. Each copy of the program folder acts as a separate library, if you need it
-2. **Strict Sorting and Track Safety**: Thanks to a three-layer architecture, the manual order of tracks is preserved even when shuffling a playlist. Furthermore, the player will never delete, move, or modify your tracks-any such interaction happens exclusively inside the player itself
-3. **Tags**: A solid list of tracks can be visually diversified and split into separate playlists using tags. Tags are displayed on the tracks in the list, and you can assign color styles to the tags themselves. Each tag is its own mini-section with its own sorting that filters the general track list without breaking it. There is also a dedicated section for untagged tracks
-
-<br>
-
 ## Screenshots (Will be available after Stage 4)
 <details>
 <summary>More Screenshots</summary>
 Nothing there yet :)
 </details>
+
+<br>
+
+## Features of the Trenfopeus Local Player
+
+1. **Portability**: No installation required; it runs even at work without administrator rights. You can carry the player with its library on a USB flash drive without copying it to every computer, as it runs directly from the drive. Each copy of the program folder acts as a separate library, if you need it
+2. **Strict Sorting and Track Safety**: Thanks to a three-layer architecture, the manual order of tracks is preserved even when shuffling a playlist. Furthermore, the player will never delete, move, or modify your tracks-any such interaction happens exclusively inside the player itself
+3. **Tags**: A solid list of tracks can be visually diversified and split into separate playlists using tags. Tags are displayed on the tracks in the list, and you can assign color styles to the tags themselves. Each tag is its own mini-section with its own sorting that filters the general track list without breaking it. There is also a dedicated section for untagged tracks
 
 <br>
 
@@ -68,19 +68,19 @@ The most complex scenario is when you have identical libraries on your computer 
 
 <br>
 
-## Особенности Локального Плеера Trenfopeus
-
-1. **Портативность**: Его не нужно устанавливать, запустится даже на работе без прав администратора. Плеер со своей библиотекой можно брать с собой на флешке, при этом не перетаскивая на каждый компьютер, ведь работает прямо через неё. Каждая копия папки программы - отдельная библиотека, если вам это нужно
-2. **Жёсткая сортировка и сохранность треков**: Благодаря трёхслойной архитектуре, обеспечивается сохранность ручного порядка треков, даже при перемешивании плейлиста, а также плеер никогда не удалит, не переместит, не изменит треки - любое такое взаимодействие исключительно внутри самого плеера
-3. **Теги**: Сплошной список треков можно разнообразить визуально и разбить на отдельные плейлисты с помощью тегов. Теги отображаются на треках в списке, а самим тегам можно задать цветовые стили. Каждый тег - свой минираздел со своей сортировкой, который фильтрует общий список треков, не ломая его. Для треков без тега также есть свой раздел
-
-<br>
-
 ## Скриншоты (Будут После 4ой Стадии)
 <details>
 <summary>Больше Скриншотов</summary>
 Пока ничего нет)
 </details>
+
+<br>
+
+## Особенности Локального Плеера Trenfopeus
+
+1. **Портативность**: Его не нужно устанавливать, запустится даже на работе без прав администратора. Плеер со своей библиотекой можно брать с собой на флешке, при этом не перетаскивая на каждый компьютер, ведь работает прямо через неё. Каждая копия папки программы - отдельная библиотека, если вам это нужно
+2. **Жёсткая сортировка и сохранность треков**: Благодаря трёхслойной архитектуре, обеспечивается сохранность ручного порядка треков, даже при перемешивании плейлиста, а также плеер никогда не удалит, не переместит, не изменит треки - любое такое взаимодействие исключительно внутри самого плеера
+3. **Теги**: Сплошной список треков можно разнообразить визуально и разбить на отдельные плейлисты с помощью тегов. Теги отображаются на треках в списке, а самим тегам можно задать цветовые стили. Каждый тег - свой минираздел со своей сортировкой, который фильтрует общий список треков, не ломая его. Для треков без тега также есть свой раздел
 
 <br>
 
