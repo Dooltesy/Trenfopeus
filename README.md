@@ -108,4 +108,4 @@ The most complex scenario is when you have identical libraries on your computer 
 
 ---
 
-# Screenshots (Will be available after 4th stage) | Скриншоты (Будут после 4ой стадии) a name="screenshots"></a>
+# Screenshots (Will be available after 4th stage) | Скриншоты (Будут после 4ой стадии) <a name="screenshots"></a>
