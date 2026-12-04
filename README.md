@@ -31,11 +31,13 @@ I got tired of online services that either lack the tracks I want or remove my f
 * `Covers/` - thumbnails of media files that do not have embedded covers are automatically saved here
 
 ### Tip on How to Update Your Music and Video Library and Synchronize it
-The most complex scenario is when you have identical libraries on your computer and a USB flash drive:
-1. Drag and drop the tracks into the player's list both on your computer and on the connected flash drive. Now the new tracks won't get lost among the old ones
-2. Drag and drop the tracks into the `Tracks/` folder on the flash drive. When moving files to another drive, they are copied, which means they will remain available for the next step
-3. Drag and drop the tracks into the `Tracks/` folder on your computer and restart the player. The paths will update to the new ones
-4. After manual sorting, copy the `library.json` and `tags.json` files from your computer to the flash drive, replacing the existing ones. Both the new paths and your sorting will be synchronized
+The most challenging scenario is when you have identical libraries on your computer and on the USB drive:
+**Loading:**
+1. Drag the tracks into the list in the player on the computer and close it. Now the new tracks won’t get lost among the old ones.
+2. Drag the tracks into the `Tracks/` folder on the computer. After launching the program, the paths will be updated to the new ones.
+**Synchronization:**
+3. After manual sorting, upload the sorting file.
+4. Copy the `Tracks/` and `Orders/` folders to the player’s folder on the USB flash drive, merging them and skipping any duplicate files, and then upload the sorting file. Both the tracks and your sorting will be synchronized.
 
 <br>
 
@@ -85,10 +87,12 @@ The most complex scenario is when you have identical libraries on your computer 
 
 ### Совет Как Обновлять Библиотеку Музыки и Видеоклипов и Синхронизировать Её
 Самый сложный сценарий - у вас идентичные библиотеки на компьютере и флешке:
-1. Перетащить треки в список в плеере на компьютере и на подключенной флешке. Теперь новые треки не потеряются среди старых
-2. Перетащить треки в папку `Tracks/` на флешке. При перемещении файлов на другой диск - они копируются, а значит останутся для следующего шага
-3. Перетащить треки в папку `Tracks/` на компьютере и перезапустить плеер. Пути обновятся на новые
-4. После ручной сортировки, файлы `library.json` и `tags.json` с компьютера скопировать на флешку с заменой. И новые пути,  и ваша сортировка синхронизируются
+**Загрузка:**
+1. Перетащить треки в список в плеере на компьютере и закрыть его. Теперь новые треки не потеряются среди старых
+2. Перетащить треки в папку `Tracks/` на компьютере. После запуска программы пути обновятся на новые
+**Синхронизация:**
+3. После ручной сортировки, выгрузить файл сортировки
+4. Копировать в папку плеера на флешке папки `Tracks/` и `Orders/` со слиянием и пропуском повторяющихся файлов, а затем загрузить файл сортировки. И треки, и ваша сортировка синхронизируются 
 
 <br>
 
