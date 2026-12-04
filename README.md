@@ -37,7 +37,7 @@ The most complex scenario is when you have identical libraries on your computer 
 2. Drag the tracks into the `Tracks/` folder on the computer. After launching the program, the paths will be updated to the new ones
 * **Synchronization:**
 3. After manual sorting, export the sorting file
-4. Copy the `Tracks/` and `Orders/` folders to the player folder on the USB flash drive, merging and skipping duplicate files, and then import the sorting file. Both the tracks and your sorting will be synchronized
+4. Copy the `Tracks/` and `Orders/` folders to the player’s folder on the USB flash drive, merging them and skipping duplicate files, and then import the sorting file. Both the tracks and your sorting will be synchronized
 
 <br>
 
@@ -92,7 +92,7 @@ The most complex scenario is when you have identical libraries on your computer 
 2. Перетащить треки в папку `Tracks/` на компьютере. После запуска программы пути обновятся на новые
 * **Синхронизация:**
 3. После ручной сортировки, экспортируйте файл сортировки
-4. Копировать в папку плеера на флешке папки `Tracks/` и `Orders/` со слиянием и пропуском повторяющихся файлов, а затем импортируйте файл сортировки. И треки, и ваша сортировка синхронизируются 
+4. Копировать в папку плеера на флешке папки `Tracks/` и `Orders/` с их слиянием и пропуском повторяющихся файлов, а затем импортируйте файл сортировки. И треки, и ваша сортировка синхронизируются 
 
 <br>
 
