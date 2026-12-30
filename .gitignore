@@ -1,0 +1,29 @@
+__pycache__/
+Orders/
+library.json
+tags.json
+Tracks/
+theme.json
+settings.json
+hotkeys.txt
+libmpv-2.dll
+libmpv.dll.a
+include/
+build/
+dist/
+Covers/
+_update/
+update.log
+update_failed.txt
+update_apply.bat
+
+# Внутренние файлы разработки и документации
+diary.txt
+diary_archive.txt
+ARCHITECTURE.md
+PROJECT_MAP.md
+
+# Кадры превью (vo=image) и его временный каталог не должны попадать в репозиторий
+[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9].jpg
+[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9].png
+trenfopeus_preview_*/

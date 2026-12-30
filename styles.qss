@@ -1,0 +1,1063 @@
+#trackList {
+    border: none;
+    border-left: 2px solid @cS-backElements;
+    background-color: @cS-background;
+    color: @cS-text;
+}
+#trackListFooter {
+    background-color: @cS-background;
+    border-left: 2px solid @cS-backElements;
+}
+#trackCountButton {
+    background-color: @cS-buttons;
+    border: none;
+    font-size: 12px;
+    padding: 0px;
+}
+#footerAddQueueButton, #footerEditTagsButton, #footerHideButton, #footerArchiveButton {
+    background-color: @cS-buttons;
+    border: none;
+    font-size: 10px;
+    padding: 0px;
+}
+#trackTotalDurationLabel {
+    color: @cS-text;
+    font-size: 12px;
+}
+#trackListFooterStatus {
+    color: @cS-notAccent;
+    font-size: 11px;
+}
+#trackListEmptyPlaceholder {
+    color: @cS-notAccent;
+    font-size: 14px;
+    background: transparent;
+}
+#btnClose, #btnMaximize, #btnMinimize {
+    background-color: @cS-buttons;
+    border: none;
+}
+#settingsButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 10px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+#pinWindowButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 10px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+#pinWindowButton:checked {
+    background-color: @cS-activeButton;
+    color: @cS-background;
+}
+#titleBar {
+    background-color: @cS-background;
+    border: none;
+}
+#titleBarTitle {
+    color: @cS-activeButton;
+    font-size: 14px;
+}
+#titleBarVersion {
+    color: @cS-notAccent;
+    font-size: 13px;
+}
+#titleBarPlayerName {
+    color: @cS-text;
+    font-size: 12px;
+}
+#updateButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 10px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+#updateButton:disabled {
+    color: @cS-text;
+}
+#archiveButton {
+    background-color: @cS-buttons;
+    border: none;
+}
+#queueButton, #allTracksButton {
+    background: transparent;
+    border: none;
+    padding: 0px;
+}
+#listControlsArea {
+    background-color: @cS-backElements;
+    border-left: 2px solid @cS-background;
+}
+#trackPanel {
+    background-color: @cS-backElements;
+}
+#contentSplitter {
+    background-color: @cS-background;
+    border: none;
+}
+#contentSplitter::handle {
+    background-color: @cS-background;
+}
+#tagsButton, #playlistShuffleButton, #playlistLoopButton, #manualSortButton {
+    background-color: @cS-buttons;
+    border: none;
+}
+#playlistLoopButton:checked, #playlistShuffleButton:checked {
+    background-color: @cS-activeButton;
+}
+#manualSortButton:checked {
+    background-color: @cS-activeButton;
+}
+#trackSearchInput {
+    background-color: @cS-background;
+    color: @cS-text;
+    border: none;
+    padding-left: 5px;
+    /* 26 px = крестик 20 + отступ 5 + запас 1: текст не уходит под кнопку очистки */
+    padding-right: 26px;
+    font-size: 12px;
+    placeholder-text-color: @cS-notAccent;
+}
+#trackSearchClearButton {
+    background-color: transparent;
+    border: none;
+    color: @cS-notAccent;
+    font-size: 10px;
+    padding: 0px;
+}
+#queuePositionLabel {
+    background-color: @cS-backElements;
+    color: @cS-text;
+    font-size: 11px;
+    padding: 0px;
+    border: none;
+}
+#tagButton {
+    border: none;
+    font-weight: bold;
+    font-size: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+#tagScrollArea, #tagScrollContent { background: transparent; border: none; }
+
+#tagInsertIndicator {
+    background: transparent;
+    border: none;
+}
+#dropTagInsertBar {
+    background-color: @cS-buttons;
+}
+
+#dropInsertBar {
+    background-color: @cS-buttons;
+}
+
+#addToEndZone {
+    background-color: @cS-background;
+    border: 3px solid @cS-buttons;
+    color: @cS-text;
+}
+
+#trackScrollBar:vertical {
+    background: transparent;
+    border: none;
+    width: 15px;
+    margin: 0px;
+}
+#trackScrollBar::groove:vertical {
+    background: transparent;
+    border: none;
+}
+#trackScrollBar::handle:vertical {
+    background-color: @cS-notAccent;
+    border: none;
+    border-radius: 4px;
+    margin: 0px 3px;
+    min-height: 30px;
+}
+#trackScrollBar::add-page:vertical, #trackScrollBar::sub-page:vertical {
+    background: transparent;
+}
+#trackScrollBar::add-line:vertical, #trackScrollBar::sub-line:vertical {
+    height: 0px;
+    width: 0px;
+}
+
+#tagsPopup {
+    background-color: @cS-backElements;
+}
+#tagsPopupList {
+    background-color: @cS-background;
+}
+#tagsPopupTitle, #tagsPopupCloseButton, #addTagButton, #tagNameLabel {
+    color: @cS-text;
+}
+#tagsPopupCloseButton, #addTagButton {
+    background-color: @cS-buttons;
+}
+#tagDeleteButton {
+    color: @cS-text;
+    background-color: @cS-buttons;
+    font-size: 9px;
+    padding: 0px;
+    border: none;
+}
+
+#trackActionsPopup {
+    background: transparent;
+    border: none;
+}
+
+#trackActionButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    margin: 0px;
+    padding: 0px;
+    font-size: 9px;
+}
+
+#tagCheckBox {
+    color: @cS-text;
+}
+
+#tagCheckBox::indicator {
+    width: 15px;
+    height: 15px;
+    background-color: @cS-buttons;
+    border: none;
+}
+#tagCheckBox::indicator:checked {
+    background-color: @cS-activeButton;
+}
+
+#addTagPopup {
+    background-color: @cS-backElements;
+}
+#colorPickerPopup {
+    background-color: @cS-backElements;
+}
+#colorPickerTitle {
+    color: @cS-text;
+}
+#colorPickerCloseButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+}
+#colorHexInput {
+    background-color: @cS-background;
+    color: @cS-text;
+    border: none;
+    padding-left: 5px;
+    font-size: 12px;
+    placeholder-text-color: @cS-notAccent;
+}
+#addTagTitle {
+    color: @cS-text;
+}
+#addTagCloseButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+}
+#tagNameInput {
+    background-color: @cS-background;
+    color: @cS-text;
+    border: none;
+    padding-left: 5px;
+}
+#tagConfirmButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+}
+#tagColorLabel {
+    color: @cS-text;
+    font-size: 10px;
+}
+#tagColorSwatch {
+    border: none;
+}
+
+#tagsPopupScrollBar:vertical {
+    background: transparent;
+    border: none;
+    width: 15px;
+    margin: 0px;
+}
+#tagsPopupScrollBar::groove:vertical {
+    background: @cS-backElements;
+    border-radius: 7px;
+}
+#tagsPopupScrollBar::handle:vertical {
+    background-color: @cS-notAccent;
+    border-radius: 4px;
+    margin: 0px 3px;
+    min-height: 30px;
+}
+#tagsPopupScrollBar::add-page:vertical, #tagsPopupScrollBar::sub-page:vertical {
+    background: transparent;
+}
+#tagsPopupScrollBar::add-line:vertical, #tagsPopupScrollBar::sub-line:vertical {
+    height: 0px;
+    width: 0px;
+}
+
+#exportOrderButton, #importOrderButton, #openOrdersFolderButton,
+#openLanguagesFolderButton, #openIconsFolderButton {
+    color: @cS-text;
+    background-color: @cS-buttons;
+}
+
+#scrollSpeed1Label, #scrollSpeed2Label, #wheelListSpeedLabel, #wheelTagRowSpeedLabel, #tagKeySwitchIntervalLabel, #trackKeySwitchIntervalLabel {
+    color: @cS-text;
+    font-size: 10px;
+}
+#scrollSettingsSaveButton, #wheelListSpeedSaveButton, #wheelTagRowSpeedSaveButton, #tagKeySwitchIntervalSaveButton, #trackKeySwitchIntervalSaveButton, #settingsTagGroupSizeSaveButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+}
+#scrollSpeed1Input, #scrollSpeed2Input, #wheelListSpeedInput, #wheelTagRowSpeedInput,
+#tagKeySwitchIntervalInput, #trackKeySwitchIntervalInput, #settingsTagGroupSizeInput {
+    background-color: @cS-background;
+    color: @cS-text;
+    border: none;
+    padding-left: 5px;
+    font-size: 12px;
+    placeholder-text-color: @cS-notAccent;
+}
+
+#trackNumberButton {
+    background-color: @cS-background;
+    border: none;
+    color: @cS-notAccent;
+}
+#trackNumberButton:checked {
+    background-color: @cS-activeButton;
+}
+#trackRow {
+    background: transparent;
+    margin-bottom: 5px;
+}
+#trackRowNewBorder {
+    background: transparent;
+    border: 1px solid @cS-activeButton;
+}
+#trackRowMissingBorder {
+    background: transparent;
+    border: 1px solid @cS-buttons;
+}
+#trackRow[selected="true"] {
+    background-color: @cS-activeButton;
+}
+#trackCover {
+    background-color: @cS-backElements;
+    border: none;
+}
+#coverOverlay {
+    background-color: rgba(0, 0, 0, 25%);
+}
+#coverQueueButton, #coverPlaylistButton, #coverPlayButton {
+    background-color: @cS-buttons;
+    border: none;
+}
+#trackTitleLabel {
+    color: @cS-text;
+}
+#trackTitleLabel[active="true"] {
+    color: @cS-activeButton;
+    font-weight: bold;
+}
+#trackTitleLabel[selected="true"] {
+    color: @cS-background;
+}
+
+#trackDurationLabel {
+    color: @cS-text;
+}
+#trackDurationLabel[active="true"] {
+    color: @cS-activeButton;
+    font-weight: bold;
+}
+#trackDurationLabel[selected="true"] {
+    color: @cS-background;
+}
+
+#trackDescriptionLabel {
+    color: @cS-notAccent;
+}
+
+#nowPlayingArea {
+    background-color: @cS-background;
+}
+
+#nowPlayingInfoArea {
+    background-color: @cS-backElements;
+}
+
+#nowPlayingTitleLabel {
+    color: @cS-text;
+    font-size: 14px;
+}
+
+#nowPlayingDescriptionLabel {
+    color: @cS-notAccent;
+    font-size: 12px;
+}
+
+#nowPlayingTagsArea {
+    background: transparent;
+    border: none;
+}
+
+#nowPlayingTagsPlaceholder {
+    color: @cS-notAccent;
+    font-size: 10px;
+}
+
+#nowPlayingVideoArea {
+    background-color: #000000;
+}
+
+#framePreviewPopup {
+    background-color: #000000;
+}
+
+#nowPlayingProgressBar {
+    background-color: @cS-backElements;
+}
+
+#nowPlayingProgressUnfilledLine {
+    background-color: @cS-background;
+}
+
+#nowPlayingProgressFill {
+    background-color: @cS-buttons;
+}
+
+#nowPlayingTimecodePopup, #instantTooltipPopup {
+    background-color: @cS-backElements;
+    color: @cS-text;
+    font-size: 12px;
+    padding: 3px 7px;
+    border: 1px solid @cS-buttons;
+}
+
+#nowPlayingControlsArea {
+    background-color: @cS-backElements;
+}
+
+/* --- Fullscreen UI-оверлей (шаг 75): прозрачные top-level полосы над видео ---
+   Полосы — отдельные полупрозрачные окна (Qt.Tool), в которые на время fullscreen
+   переносятся инфо-блок, прогресс и панель кнопок. Фон полос и их контейнеров обязан
+   быть прозрачным, иначе белая/тёмная заливка закроет видео. Селекторы-потомки с
+   двумя id перекрывают непрозрачный фон #nowPlayingInfoArea/#nowPlayingControlsArea
+   из правил выше; кнопки, теги и полосы прогресса/громкости сохраняют свои стили. */
+#fullscreenInfoOverlay, #fullscreenControlsOverlay {
+    background: transparent;
+    border: none;
+}
+
+#fullscreenInfoOverlay #nowPlayingInfoArea,
+#fullscreenControlsOverlay #nowPlayingControlsArea {
+    background: transparent;
+    border: none;
+}
+
+#playPauseButton {
+    background-color: @cS-buttons;
+    border: none;
+}
+
+#nextTrackButton, #muteButton, #previousTrackButton, #loopButton {
+    background-color: @cS-buttons;
+    font-size: 9px;
+    border: none;
+    padding: 0px;
+}
+
+#archiveToggleButton, #hideToggleButton, #fullscreenButton, #stopButton {
+    background-color: @cS-buttons;
+    font-size: 9px;
+    border: none;
+    padding: 0px;
+}
+
+#loopButton:checked {
+    background-color: @cS-activeButton;
+}
+
+#playbackTimeLabel {
+    color: @cS-text;
+    font-size: 12px;
+}
+
+#volumeTrack {
+    background-color: @cS-backElements;
+}
+
+#volumeTrackFill {
+    background-color: @cS-buttons;
+}
+
+#coverRemoveQueueButton {
+    background-color: @cS-buttons;
+    border: none;
+}
+
+#inlineFieldEditor {
+    background-color: @cS-background;
+    color: @cS-text;
+    border: 1px solid @cS-buttons;
+    padding-left: 5px;
+    placeholder-text-color: @cS-notAccent;
+}
+
+#volumeTrackLimit {
+    background-color: @cS-notAccent;
+    border: none;
+}
+
+#noTagsButton {
+    background-color: @cS-buttons;
+    border: none;
+}
+#exportThemeButton, #importThemeButton, #openThemesFolderButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+}
+#themeNameInput {
+    background-color: @cS-background;
+    color: @cS-text;
+    border: none;
+    padding-left: 5px;
+    placeholder-text-color: @cS-notAccent;
+}
+#themeElementLabel {
+    color: @cS-text;
+    font-size: 10px;
+}
+#themeColorSwatch {
+    border: none;
+}
+#themeDeleteButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 10px;
+}
+#themeHoverHeader {
+    color: @cS-text;
+    font-size: 10px;
+}
+#hoverModeDarkButton, #hoverModeLightButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 10px;
+    padding: 0px;
+}
+#hoverModeDarkButton:checked, #hoverModeLightButton:checked {
+    background-color: @cS-activeButton;
+    color: @cS-background;
+}
+#trackListScrollUpIndicator, #trackListScrollDownIndicator {
+    background-color: @cS-activeButton;
+    border: none;
+    padding: 0px;
+}
+
+/* --- Окно настроек (шаг 69): три вкладки, ряд шаблонов тем --- */
+#settingsWindow {
+    background-color: @cS-backElements;
+}
+#settingsWindowHeader {
+    background-color: @cS-backElements;
+    border: none;
+}
+#settingsWindowTitle {
+    color: @cS-text;
+    font-size: 14px;
+}
+#settingsWindowCloseButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+}
+#settingsTabs::pane {
+    border: none;
+}
+#settingsTabs QTabBar::tab {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 12px;
+    padding: 6px 14px;
+}
+#settingsTabs QTabBar::tab:selected {
+    background-color: @cS-activeButton;
+    color: @cS-background;
+}
+#settingsSectionTitle {
+    color: @cS-text;
+    font-size: 12px;
+    font-weight: bold;
+}
+#settingsPageScrollArea {
+    background-color: @cS-backElements;
+    border: none;
+}
+#settingsPageViewport {
+    background: transparent;
+}
+#settingsPageContent {
+    background-color: @cS-backElements;
+}
+/* Горячие клавиши (шаг 117, 121, 124): секции, строки-контейнеры, кнопки захвата/сброса,
+   подсказки и подпись футера. Обводка конфликтов — на контейнере #hotkeyRow (@cS-buttons /
+   @cS-activeButton); режим захвата меняет фон кнопки на @cS-background. */
+#hotkeysCategorySection {
+    background: transparent;
+}
+#hotkeysFooterNote,
+#hotkeysPopupsFixedNote {
+    background: transparent;
+    color: @cS-text;
+    font-size: 11px;
+    padding: 2px 8px 0px 8px;
+}
+#hotkeyRow {
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 6px;
+}
+#hotkeyRow[hotkeyState="cross"] {
+    border: 2px solid @cS-buttons;
+}
+#hotkeyRow[hotkeyState="conflict"] {
+    border: 2px solid @cS-activeButton;
+}
+#hotkeyCaptureButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: 2px solid transparent;
+    font-size: 11px;
+    padding: 0px 8px;
+}
+#hotkeyCaptureButton[hotkeyCapturing="true"] {
+    background-color: @cS-background;
+    color: @cS-text;
+    border: 2px solid transparent;
+}
+#hotkeyActionLabel {
+    color: @cS-text;
+    font-size: 11px;
+}
+#hotkeyHintLabel {
+    color: @cS-notAccent;
+    font-size: 10px;
+}
+#hotkeyResetButton, #resetAllHotkeysButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 10px;
+    padding: 0px 8px;
+}
+/* Список выбора языка (шаг 88): вид как у остальных полей настроек */
+#settingsLanguageComboBox, #settingsIconsComboBox {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    padding-left: 5px;
+    font-size: 12px;
+}
+#settingsLanguageComboBox::drop-down, #settingsIconsComboBox::drop-down {
+    border: none;
+    width: 20px;
+}
+#settingsLanguageComboBox QAbstractItemView, #settingsIconsComboBox QAbstractItemView {
+    background-color: @cS-backElements;
+    color: @cS-text;
+    border: 1px solid @cS-buttons;
+    selection-background-color: @cS-activeButton;
+    selection-color: @cS-background;
+    outline: none;
+}
+#settingsScrollBar:vertical {
+    background: transparent;
+    border: none;
+    width: 15px;
+    margin: 0px;
+}
+#settingsScrollBar::groove:vertical {
+    background: @cS-backElements;
+    border-radius: 7px;
+}
+#settingsScrollBar::handle:vertical {
+    background-color: @cS-notAccent;
+    border-radius: 4px;
+    margin: 0px 3px;
+    min-height: 30px;
+}
+#settingsScrollBar::add-page:vertical, #settingsScrollBar::sub-page:vertical {
+    background: transparent;
+}
+#settingsScrollBar::add-line:vertical, #settingsScrollBar::sub-line:vertical {
+    height: 0px;
+    width: 0px;
+}
+#themesRowScrollArea {
+    background-color: @cS-background;
+    border: none;
+}
+/* вьюпорт QScrollArea по умолчанию залит палитрой Base (белый): гасим его и красим
+   ряд цветом контента — фон обязан приходить из QSS, а не из палитры */
+#themesRowViewport {
+    background: transparent;
+}
+#themesRowContent {
+    background-color: @cS-background;
+}
+#themesRowScrollBar:horizontal {
+    background: transparent;
+    border: none;
+    height: 15px;
+    margin: 0px;
+}
+#themesRowScrollBar::groove:horizontal {
+    background: @cS-background;
+    border-radius: 7px;
+}
+#themesRowScrollBar::handle:horizontal {
+    background-color: @cS-notAccent;
+    border-radius: 4px;
+    margin: 3px 0px;
+    min-width: 30px;
+}
+#themesRowScrollBar::add-page:horizontal, #themesRowScrollBar::sub-page:horizontal {
+    background: transparent;
+}
+#themesRowScrollBar::add-line:horizontal, #themesRowScrollBar::sub-line:horizontal {
+    height: 0px;
+    width: 0px;
+}
+/* Чекбоксы поведения (шаг 72): те же цвета и размер индикатора, что у #tagCheckBox */
+#settingsMarkFoundCheckBox, #settingsResetWidthCheckBox, #settingsAutoScrollCheckBox,
+#settingsKeepPinBetweenModesCheckBox, #settingsTagGroupsScrollBarCheckBox {
+    color: @cS-text;
+    font-size: 11px;
+    spacing: 6px;
+}
+#settingsMarkFoundCheckBox::indicator, #settingsResetWidthCheckBox::indicator,
+#settingsAutoScrollCheckBox::indicator, #settingsKeepPinBetweenModesCheckBox::indicator,
+#settingsTagGroupsScrollBarCheckBox::indicator {
+    width: 15px;
+    height: 15px;
+    background-color: @cS-buttons;
+    border: none;
+}
+#settingsMarkFoundCheckBox::indicator:checked, #settingsResetWidthCheckBox::indicator:checked,
+#settingsAutoScrollCheckBox::indicator:checked,
+#settingsKeepPinBetweenModesCheckBox::indicator:checked,
+#settingsTagGroupsScrollBarCheckBox::indicator:checked {
+    background-color: @cS-activeButton;
+}
+
+/* --- Picture in Picture (шаг 77): кнопка в шапке и полосы поверх видео ---
+   Полосы PiP — отдельные полупрозрачные top-level окна (как fullscreen-оверлей,
+   §5.96/§5.98): их фон и фон контейнеров обязан быть прозрачным, иначе заливка
+   закроет видео. Новых cS-* нет. */
+#pictureInPictureButton, #miniPlayerButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 10px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+#pictureInPictureButton:disabled {
+    color: @cS-notAccent;
+}
+/* окно PiP: чёрный фон вместо панельного (инфо/прогресс/кнопки скрыты) */
+#nowPlayingArea[pipMode="true"] {
+    background-color: #000000;
+}
+#pipTopOverlay, #pipBottomOverlay {
+    background: transparent;
+    border: none;
+}
+#pipTopOverlay #pipTopContent, #pipBottomOverlay #pipBottomContent {
+    background: transparent;
+    border: none;
+}
+#pipQueueLabel {
+    color: @cS-text;
+    font-size: 11px;
+}
+#pipTitleLabel {
+    color: @cS-text;
+    font-size: 12px;
+}
+#pipDescriptionLabel {
+    color: @cS-notAccent;
+    font-size: 10px;
+}
+#pipTagsArea {
+    background: transparent;
+}
+#pipTagsEllipsis {
+    color: @cS-notAccent;
+    font-size: 10px;
+}
+#pipTimeLabel {
+    color: @cS-text;
+    font-size: 11px;
+}
+#pipMiniButton, #pipReturnButton, #pipLoopButton, #pipPrevButton, #pipNextButton, #pipMuteButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 9px;
+    padding: 0px;
+}
+#pipLoopButton:checked {
+    background-color: @cS-activeButton;
+}
+
+/* --- Миниплеер (шаг 78): область активного трека и её кнопки ---
+   Новых cS-* нет: фон области — @cS-background, кнопки — @cS-buttons,
+   нажатые/включённые — @cS-activeButton. Прогресс использует существующие
+   #nowPlayingProgressBar/#nowPlayingProgressFill/#nowPlayingProgressUnfilledLine. */
+#miniActiveTrackArea {
+    background-color: @cS-background;
+    border: none;
+}
+#miniQueueLabel {
+    color: @cS-text;
+    font-size: 11px;
+    padding: 0px;
+}
+#miniTimeLabel {
+    color: @cS-text;
+    font-size: 11px;
+    padding: 0px;
+}
+#miniPinButton, #miniMinimizeButton, #miniPipButton, #miniRestoreButton,
+#miniLoopButton, #miniPrevButton, #miniPlayPauseButton, #miniNextButton,
+#miniMuteButton {
+    background-color: @cS-buttons;
+    color: @cS-text;
+    border: none;
+    font-size: 9px;
+    padding: 0px;
+}
+#miniPinButton:checked, #miniLoopButton:checked {
+    background-color: @cS-activeButton;
+    color: @cS-background;
+}
+#miniPipButton:disabled {
+    color: @cS-notAccent;
+}
+
+/* --- Hover/pressed по тумблерам темы (шаг 81) -------------------------------
+   Порядок строгий: обычный hover → обычный pressed → checked hover → checked
+   pressed. Внутри групп селекторы объединены запятой. Цвета производные от
+   @cS-buttons/@cS-activeButton/@cS-notAccent и считаются в apply_theme. */
+
+/* Группа A — обычные кнопки (фон @cS-buttons), в т.ч. checkable в невыбранном */
+#trackCountButton:hover, #footerAddQueueButton:hover, #footerEditTagsButton:hover,
+#footerHideButton:hover, #footerArchiveButton:hover, #btnClose:hover,
+#btnMaximize:hover, #btnMinimize:hover, #settingsButton:hover,
+#pinWindowButton:hover, #updateButton:hover, #archiveButton:hover,
+#noTagsButton:hover, #tagsButton:hover, #playlistShuffleButton:hover,
+#playlistLoopButton:hover, #manualSortButton:hover, #tagsPopupCloseButton:hover,
+#addTagButton:hover, #tagDeleteButton:hover, #trackActionButton:hover,
+#colorPickerCloseButton:hover, #addTagCloseButton:hover, #tagConfirmButton:hover,
+#exportOrderButton:hover, #importOrderButton:hover, #openOrdersFolderButton:hover,
+#openLanguagesFolderButton:hover, #openIconsFolderButton:hover,
+#scrollSettingsSaveButton:hover, #wheelListSpeedSaveButton:hover, #wheelTagRowSpeedSaveButton:hover, #tagKeySwitchIntervalSaveButton:hover, #trackKeySwitchIntervalSaveButton:hover, #settingsTagGroupSizeSaveButton:hover, #coverQueueButton:hover,
+#coverPlaylistButton:hover, #coverPlayButton:hover,
+#coverRemoveQueueButton:hover, #playPauseButton:hover, #nextTrackButton:hover,
+#muteButton:hover, #previousTrackButton:hover, #loopButton:hover,
+#archiveToggleButton:hover, #hideToggleButton:hover, #fullscreenButton:hover,
+#stopButton:hover, #exportThemeButton:hover, #importThemeButton:hover,
+#openThemesFolderButton:hover, #themeDeleteButton:hover,
+#settingsWindowCloseButton:hover, #pictureInPictureButton:hover,
+#miniPlayerButton:hover, #pipMiniButton:hover, #pipReturnButton:hover,
+#pipLoopButton:hover, #pipPrevButton:hover, #pipNextButton:hover,
+#pipMuteButton:hover, #miniPinButton:hover, #miniMinimizeButton:hover,
+#miniPipButton:hover, #miniRestoreButton:hover, #miniLoopButton:hover,
+#miniPrevButton:hover, #miniPlayPauseButton:hover, #miniNextButton:hover,
+#miniMuteButton:hover, #hoverModeDarkButton:hover, #hoverModeLightButton:hover,
+#hotkeyCaptureButton:hover, #hotkeyResetButton:hover, #resetAllHotkeysButton:hover {
+    background-color: @cS-hoverButtons;
+}
+
+/* Группа C — кнопки, у которых базовый фон всегда @cS-activeButton */
+#trackListScrollUpIndicator:hover, #trackListScrollDownIndicator:hover {
+    background-color: @cS-hoverActiveButton;
+}
+
+/* Группа D — чекбоксы (индикаторы) */
+#tagCheckBox::indicator:hover, #settingsMarkFoundCheckBox::indicator:hover,
+#settingsResetWidthCheckBox::indicator:hover,
+#settingsAutoScrollCheckBox::indicator:hover,
+#settingsKeepPinBetweenModesCheckBox::indicator:hover {
+    background-color: @cS-hoverButtons;
+}
+
+/* Группа E — вкладки настроек */
+#settingsTabs QTabBar::tab:hover {
+    background-color: @cS-hoverButtons;
+}
+
+/* Группа F — крестик очистки поиска (цвет текста, не фон) */
+#trackSearchClearButton:hover {
+    color: @cS-hoverNotAccent;
+}
+
+/* Группа G — ручка сплиттера (pressed у QSplitterHandle ненадёжен) */
+#contentSplitter::handle:hover {
+    background-color: @cS-hoverButtons;
+}
+
+/* Группа H — полосы прокрутки (категория «Прочее») */
+#trackScrollBar::handle:vertical:hover, #tagsPopupScrollBar::handle:vertical:hover,
+#settingsScrollBar::handle:vertical:hover,
+#themesRowScrollBar::handle:horizontal:hover {
+    background-color: @cS-hoverNotAccent;
+}
+
+/* Группа A — обычный pressed */
+#trackCountButton:pressed, #footerAddQueueButton:pressed,
+#footerEditTagsButton:pressed, #footerHideButton:pressed,
+#footerArchiveButton:pressed, #btnClose:pressed, #btnMaximize:pressed,
+#btnMinimize:pressed, #settingsButton:pressed, #pinWindowButton:pressed,
+#updateButton:pressed, #archiveButton:pressed, #noTagsButton:pressed,
+#tagsButton:pressed, #playlistShuffleButton:pressed, #playlistLoopButton:pressed,
+#manualSortButton:pressed, #tagsPopupCloseButton:pressed, #addTagButton:pressed,
+#tagDeleteButton:pressed, #trackActionButton:pressed,
+#colorPickerCloseButton:pressed, #addTagCloseButton:pressed,
+#tagConfirmButton:pressed, #exportOrderButton:pressed,
+#importOrderButton:pressed, #openOrdersFolderButton:pressed,
+#openLanguagesFolderButton:pressed, #openIconsFolderButton:pressed,
+#scrollSettingsSaveButton:pressed, #wheelListSpeedSaveButton:pressed, #wheelTagRowSpeedSaveButton:pressed, #tagKeySwitchIntervalSaveButton:pressed, #trackKeySwitchIntervalSaveButton:pressed, #settingsTagGroupSizeSaveButton:pressed, #coverQueueButton:pressed,
+#coverPlaylistButton:pressed, #coverPlayButton:pressed,
+#coverRemoveQueueButton:pressed, #playPauseButton:pressed,
+#nextTrackButton:pressed, #muteButton:pressed, #previousTrackButton:pressed,
+#loopButton:pressed, #archiveToggleButton:pressed, #hideToggleButton:pressed,
+#fullscreenButton:pressed, #stopButton:pressed, #exportThemeButton:pressed,
+#importThemeButton:pressed, #openThemesFolderButton:pressed,
+#themeDeleteButton:pressed, #settingsWindowCloseButton:pressed,
+#pictureInPictureButton:pressed, #miniPlayerButton:pressed,
+#pipMiniButton:pressed, #pipReturnButton:pressed, #pipLoopButton:pressed,
+#pipPrevButton:pressed, #pipNextButton:pressed, #pipMuteButton:pressed,
+#miniPinButton:pressed, #miniMinimizeButton:pressed, #miniPipButton:pressed,
+#miniRestoreButton:pressed, #miniLoopButton:pressed, #miniPrevButton:pressed,
+#miniPlayPauseButton:pressed, #miniNextButton:pressed, #miniMuteButton:pressed,
+#hoverModeDarkButton:pressed, #hoverModeLightButton:pressed,
+#hotkeyCaptureButton:pressed, #hotkeyResetButton:pressed, #resetAllHotkeysButton:pressed {
+    background-color: @cS-pressedButtons;
+}
+
+/* Шаг 121: в режиме захвата фон кнопки остаётся @cS-background даже при hover/pressed
+   (правила после общих hover/pressed + атрибут в селекторе для специфичности). */
+#hotkeyCaptureButton[hotkeyCapturing="true"]:hover,
+#hotkeyCaptureButton[hotkeyCapturing="true"]:pressed {
+    background-color: @cS-background;
+    color: @cS-text;
+}
+
+/* Группа C — pressed */
+#trackListScrollUpIndicator:pressed, #trackListScrollDownIndicator:pressed {
+    background-color: @cS-pressedActiveButton;
+}
+
+/* Группа D — pressed */
+#tagCheckBox::indicator:pressed, #settingsMarkFoundCheckBox::indicator:pressed,
+#settingsResetWidthCheckBox::indicator:pressed,
+#settingsAutoScrollCheckBox::indicator:pressed,
+#settingsKeepPinBetweenModesCheckBox::indicator:pressed {
+    background-color: @cS-pressedButtons;
+}
+
+/* Группа E — pressed */
+#settingsTabs QTabBar::tab:pressed {
+    background-color: @cS-pressedButtons;
+}
+
+/* Группа F — pressed */
+#trackSearchClearButton:pressed {
+    color: @cS-pressedNotAccent;
+}
+
+/* Группа H — pressed */
+#trackScrollBar::handle:vertical:pressed,
+#tagsPopupScrollBar::handle:vertical:pressed,
+#settingsScrollBar::handle:vertical:pressed,
+#themesRowScrollBar::handle:horizontal:pressed {
+    background-color: @cS-pressedNotAccent;
+}
+
+/* Группа B — активные/включённые кнопки: checked hover */
+#pinWindowButton:checked:hover, #playlistLoopButton:checked:hover,
+#playlistShuffleButton:checked:hover,
+#manualSortButton:checked:hover, #loopButton:checked:hover,
+#pipLoopButton:checked:hover, #miniPinButton:checked:hover,
+#miniLoopButton:checked:hover, #hoverModeDarkButton:checked:hover,
+#hoverModeLightButton:checked:hover {
+    background-color: @cS-hoverActiveButton;
+}
+
+/* Группа D — checked hover */
+#tagCheckBox::indicator:checked:hover,
+#settingsMarkFoundCheckBox::indicator:checked:hover,
+#settingsResetWidthCheckBox::indicator:checked:hover,
+#settingsAutoScrollCheckBox::indicator:checked:hover,
+#settingsKeepPinBetweenModesCheckBox::indicator:checked:hover {
+    background-color: @cS-hoverActiveButton;
+}
+
+/* Группа E — выбранная вкладка: hover */
+#settingsTabs QTabBar::tab:selected:hover {
+    background-color: @cS-hoverActiveButton;
+}
+
+/* Группа B — checked pressed */
+#pinWindowButton:checked:pressed, #playlistLoopButton:checked:pressed,
+#playlistShuffleButton:checked:pressed,
+#manualSortButton:checked:pressed, #loopButton:checked:pressed,
+#pipLoopButton:checked:pressed, #miniPinButton:checked:pressed,
+#miniLoopButton:checked:pressed, #hoverModeDarkButton:checked:pressed,
+#hoverModeLightButton:checked:pressed {
+    background-color: @cS-pressedActiveButton;
+}
+
+/* Группа D — checked pressed */
+#tagCheckBox::indicator:checked:pressed,
+#settingsMarkFoundCheckBox::indicator:checked:pressed,
+#settingsResetWidthCheckBox::indicator:checked:pressed,
+#settingsAutoScrollCheckBox::indicator:checked:pressed,
+#settingsKeepPinBetweenModesCheckBox::indicator:checked:pressed {
+    background-color: @cS-pressedActiveButton;
+}
+
+/* Группа E — выбранная вкладка: pressed */
+#settingsTabs QTabBar::tab:selected:pressed {
+    background-color: @cS-pressedActiveButton;
+}
+
+/* Шаг 139: рамка выбора попапов рисуется нативным оверлеем PopupNavigator (PE_FrameFocusRect), без QSS-обводки. */
