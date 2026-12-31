@@ -6,7 +6,7 @@ a = Analysis(
     ['main.py'],
     pathex=[],
     binaries=[],
-    datas=[],
+    datas=[('LICENSE', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -47,7 +47,7 @@ coll = COLLECT(
 # Копируем нужные файлы и папки из репозитория прямо рядом с Trenfopeus.exe
 dist_dir = os.path.join('dist', 'Trenfopeus')
 
-files_to_copy = ['libmpv-2.dll', 'styles.qss', 'theme.json']
+files_to_copy = ['LICENSE', 'libmpv-2.dll', 'styles.qss', 'theme.json']
 for file_name in files_to_copy:
     if os.path.exists(file_name):
         shutil.copy2(file_name, os.path.join(dist_dir, file_name))

@@ -81,16 +81,32 @@ if errorlevel 1 (
     goto :fail
 )
 
+echo 7. Отправляем свежий исходный код в ветку main...
+git add -A
+if errorlevel 1 (
+    echo [ОШИБКА] Не удалось подготовить изменения для git commit.
+    goto :fail
+)
+git commit -m "Release %TAG%"
+if errorlevel 1 (
+    echo Изменений для коммита нет — продолжаем с текущим состоянием ветки main.
+)
+git push origin main
+if errorlevel 1 (
+    echo [ОШИБКА] Не удалось отправить исходный код в origin/main.
+    goto :fail
+)
+
 gh release view "%TAG%" >nul 2>nul
 if errorlevel 1 (
-    echo 7. Публикуем новый релиз %TAG%...
+    echo 8. Публикуем новый релиз %TAG%...
     gh release create "%TAG%" "%ZIP_PATH%" --repo Dooltesy/Trenfopeus --title "%TAG%" --notes "Обновление %TAG%" --latest
     if errorlevel 1 (
         echo [ОШИБКА] Не удалось опубликовать релиз %TAG% на GitHub.
         goto :fail
     )
 ) else (
-    echo 7. Релиз %TAG% уже есть — обновляем ассет...
+    echo 8. Релиз %TAG% уже есть — обновляем ассет...
     gh release upload "%TAG%" "%ZIP_PATH%" --clobber
     if errorlevel 1 (
         echo [ОШИБКА] Не удалось загрузить архив в существующий релиз %TAG%.

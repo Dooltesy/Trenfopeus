@@ -926,7 +926,6 @@ class TrackListWidget(QListWidget):
     def _clear_visual_cursor(self) -> None:
         """Снимает визуальный курсор (память сессии сохраняется); скролл не меняет."""
         self._cursor_item = None
-        self._apply_cursor_overlay(None)
         scrollbar = self.verticalScrollBar()
         old_scroll = scrollbar.value()
         if self.currentItem() is not None or self.currentRow() != -1:
@@ -976,12 +975,16 @@ class TrackListWidget(QListWidget):
         return row if isinstance(row, TrackRowWidget) else None
 
     def _sync_cursor_overlay(self) -> None:
-        """Показывает оверлей обложки ровно у строки-курсора видимого списка."""
-        row = self._cursor_row_widget() if self.isVisible() else None
-        self._apply_cursor_overlay(row)
+        """Курсор/выделение не показывают кнопки обложки: оверлей ведёт только hover."""
+        return
 
     def _apply_cursor_overlay(self, row: TrackRowWidget | None) -> None:
-        """Единственная точка видимости кнопок обложки: только у строки-курсора."""
+        """Единственная точка видимости кнопок обложки: только у строки под мышью.
+
+        Вызывается из _apply_hovered_row (таймер/прокрутка/show/hide/drag); курсор
+        и выделение списка оверлей не трогают. Живой старый ряд скрывается, если
+        он ещё не уничтожен (guard RuntimeError на deferred delete).
+        """
         if row is self._cursor_overlay_row:
             return
         old = self._cursor_overlay_row
@@ -992,7 +995,10 @@ class TrackListWidget(QListWidget):
             except RuntimeError:
                 pass
         if row is not None:
-            row.set_cover_hover(True)
+            try:
+                row.set_cover_hover(True)
+            except RuntimeError:
+                self._cursor_overlay_row = None
 
     def _select_cursor_on_click(self, item: QListWidgetItem | None) -> None:
         """ЛКМ по строке (тело/обложка/номер/кнопки): переносит курсор, не трогая выделение."""
@@ -1419,20 +1425,27 @@ class TrackListWidget(QListWidget):
         self._apply_hovered_row(self._row_at_global(QCursor.pos()))
 
     def _apply_hovered_row(self, row: TrackRowWidget | None) -> None:
-        """Идемпотентно приводит hover-цвет текста к строке row (или ни к одной).
+        """Идемпотентно приводит hover-цвет текста и оверлей к строке row.
 
-        Оверлей обложки здесь больше не участвует: кнопки действий показываются
-        ТОЛЬКО у строки-курсора списка (_apply_cursor_overlay). set_text_hover() —
-        единственная точка hover-цвета номера/названия/описания.
+        Кнопки действий обложки видны только у строки под мышью (приоритет над
+        курсором/выделением списка): единственная точка обоих эффектов — hover.
+        set_text_hover() — точка hover-цвета номера/названия/описания.
         """
+        self._apply_cursor_overlay(row)
         if row is self._hovered_row:
             return
         old = self._hovered_row
         self._hovered_row = row
         if old is not None:
-            old.set_text_hover(False)
+            try:
+                old.set_text_hover(False)
+            except RuntimeError:
+                pass
         if row is not None:
-            row.set_text_hover(True)
+            try:
+                row.set_text_hover(True)
+            except RuntimeError:
+                self._hovered_row = None
 
     def queue_composition_ids(self) -> list[str]:
         """Состав Queue для «Плейлист отсюда»/«Перемешать» в порядке _visible_ids.
@@ -4138,8 +4151,9 @@ class TrackRowWidget(QWidget):
         """Единственная точка показа/скрытия оверлея обложки.
 
         Вызывается ТОЛЬКО TrackListWidget (из `_apply_cursor_overlay`): оверлей с
-        кнопками действий виден только у строки-курсора списка, поэтому две строки не
-        могут «залипнуть» с видимыми кнопками одновременно. Сигналов не эмитит.
+        кнопками действий виден только у строки под курсором мыши (приоритет над
+        курсором/выделением), поэтому две строки не могут «залипнуть» с кнопками
+        одновременно. Сигналов не эмитит.
         """
         self._cover_overlay.setVisible(bool(visible))
 
